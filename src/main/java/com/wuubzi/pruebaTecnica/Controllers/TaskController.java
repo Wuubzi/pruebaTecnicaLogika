@@ -25,7 +25,7 @@ public class TaskController {
     @GetMapping("/getAllTasks")
     public ResponseEntity<Page<Task>>  getAllTasks(
             @RequestParam(defaultValue = "0", required = false) int page,
-            @RequestParam(defaultValue = "2", required = false) int size,
+            @RequestParam(defaultValue = "5", required = false) int size,
             @RequestParam(required = false) String search,
             @RequestParam(required = false) String status,
             @RequestParam(required = false) String sort
