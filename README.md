@@ -63,7 +63,7 @@ public class User {
 
 El usuario administrador se crea **automáticamente** mediante una migración de **Flyway** al arrancar la aplicación por primera vez.
 
-* Email: `admin@gmail.com`
+* Gmail: `admin@gmail.com`
 * Password: `admin123`
 
 No es necesario crear el usuario manualmente.
@@ -230,14 +230,14 @@ POST /api/v1/auth/login
 
 **Credenciales iniciales (usuario creado automáticamente por Flyway):**
 
-* Email: `admin@gmail.com`
+* Gmail: `admin@gmail.com`
 * Password: `admin123`
 
 ###  Request (Postman)
 
 ```json
 {
-  "email": "admin@gmail.com",
+  "gmail": "admin@gmail.com",
   "password": "admin123"
 }
 ```

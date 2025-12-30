@@ -11,6 +11,7 @@ import jakarta.persistence.EntityNotFoundException;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.authentication.AuthenticationManager;
+import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
@@ -44,7 +45,7 @@ public class AuthService {
 
         boolean isPasswordMatch =  passwordEncoder.matches(loginRequestDTO.getPassword(), user.getPassword());
         if (!isPasswordMatch) {
-            throw new RuntimeException("La contraseña es incorrecta");
+            throw new BadCredentialsException("La contraseña es incorrecta");
         }
 
         authenticationManager.authenticate(
