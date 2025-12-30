@@ -244,7 +244,7 @@ POST /api/v1/auth/login
 
  **Ejemplo en Postman**
 
-![img_2.png](img_2.png)
+![img_2.png](images/img_2.png)
 
 ###  Response
 
@@ -260,7 +260,7 @@ POST /api/v1/auth/login
 
  **Respuesta exitosa**
 
-![img_3.png](img_3.png)
+![img_3.png](images/img_3.png)
 
 El token JWT devuelto debe enviarse en los siguientes endpoints usando el header:
 
@@ -294,7 +294,7 @@ GET /api/v1/task/getAllTasks
 ###  Request 
 
 
-![img_4.png](img_4.png)
+![img_4.png](images/img_4.png)
 
 ###  Response
 
@@ -366,7 +366,7 @@ GET /api/v1/task/getAllTasks
 ```
 **Respuesta exitosa**
 
-![img_6.png](img_6.png)
+![img_6.png](images/img_6.png)
 
 
 
@@ -380,7 +380,7 @@ GET /api/v1/task/getTask?idTask=1
 
 ###  Request
 
-![img_7.png](img_7.png)
+![img_7.png](images/img_7.png)
 
 ###  Response
 
@@ -396,7 +396,7 @@ GET /api/v1/task/getTask?idTask=1
 
 **Respuesta exitosa**
 
-![img_9.png](img_9.png)
+![img_9.png](images/img_9.png)
 
 
 
@@ -418,7 +418,7 @@ POST /api/v1/task/createTask
 }
 ```
 
-![img_10.png](img_10.png)
+![img_10.png](images/img_10.png)
 
 ###  Response
 
@@ -434,7 +434,7 @@ POST /api/v1/task/createTask
 
 **Respuesta exitosa**
 
-![img_11.png](img_11.png)
+![img_11.png](images/img_11.png)
 
 
 
@@ -456,7 +456,7 @@ PUT /api/v1/task/updateTask?idTask=1
 }
 ```
 
-![img_12.png](img_12.png)
+![img_12.png](images/img_12.png)
 
 ###  Response
 
@@ -472,7 +472,7 @@ PUT /api/v1/task/updateTask?idTask=1
 
 **Respuesta exitosa**
 
-![img_13.png](img_13.png)
+![img_13.png](images/img_13.png)
 
 
 
@@ -486,7 +486,7 @@ DELETE /api/v1/task/deleteTask?idTask=1
 
 ###  Request
 
-![img_14.png](img_14.png)
+![img_14.png](images/img_14.png)
 
 ###  Response
 
@@ -497,7 +497,7 @@ DELETE /api/v1/task/deleteTask?idTask=1
 ```
 
 **Respuesta exitosa**
-![img_15.png](img_15.png)
+![img_15.png](images/img_15.png)
 
 ---
 
